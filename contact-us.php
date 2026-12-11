@@ -65,6 +65,10 @@ require __DIR__ . '/includes/header.php';
                 <span class="contact-details__icon"><img src="assets/icons/phone.svg" alt=""></span>
                 <span><strong>Call us</strong><span>+91-9175298148</span><small>9:00 AM – 9:00 PM</small></span>
             </a>
+            <div class="contact-details__item">
+                <span class="contact-details__icon"><img src="assets/icons/map-pin.svg" alt=""></span>
+                <span><strong>Our location</strong><span>Amravati, Maharashtra</span></span>
+            </div>
             <a class="contact-details__item" href="mailto:manasbapat55@gmail.com">
                 <span class="contact-details__icon"><img src="assets/icons/mail.svg" alt=""></span>
                 <span><strong>Email us</strong><span>manasbapat55@gmail.com</span></span>
@@ -102,6 +106,41 @@ require __DIR__ . '/includes/header.php';
                 <button type="submit">Send message <span aria-hidden="true">&#8594;</span></button>
             </form>
         </div>
+    </div>
+</section>
+
+<section class="contact-map" aria-labelledby="contact-map-title">
+    <div class="contact-map__inner">
+        <div class="contact-map__heading">
+            <div>
+                <p class="contact-page__eyebrow">Find us</p>
+                <h2 id="contact-map-title">Our location</h2>
+            </div>
+        </div>
+        <iframe title="Map of Amravati, Maharashtra" src="https://maps.google.com/maps?q=Amravati%2C%20Maharashtra&amp;output=embed" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+</section>
+
+<section class="about-service-strip" aria-label="Store information">
+    <div>
+        <img src="assets/icons/truck.svg" alt="">
+        <h2>Delivery</h2>
+        <p><a href="orders-shipping.php">View shipping information</a></p>
+    </div>
+    <div>
+        <img src="assets/icons/heart.svg" alt="">
+        <h2>Thoughtful Gifts</h2>
+        <p>Gifts for the moments that matter.</p>
+    </div>
+    <div>
+        <img src="assets/icons/lock.svg" alt="">
+        <h2>Payments</h2>
+        <p>Payment options at checkout.</p>
+    </div>
+    <div>
+        <img src="assets/icons/mail.svg" alt="">
+        <h2>Contact Us</h2>
+        <p><a href="mailto:manasbapat55@gmail.com">manasbapat55@gmail.com</a><br><a href="tel:+919175298148">+91-9175298148</a></p>
     </div>
 </section>
 <?php require __DIR__ . '/includes/footer.php'; ?>
