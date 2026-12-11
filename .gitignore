@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+/uploads/
+/storage/
+*.log
+.DS_Store
+/includes/push.local.php

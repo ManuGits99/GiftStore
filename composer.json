@@ -1,0 +1,12 @@
+{
+    "name": "giftstore/website",
+    "description": "Gift Store web push dependencies",
+    "require": {
+        "minishlink/web-push": "^10.0"
+    },
+    "config": {
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
+    }
+}

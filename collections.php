@@ -1,0 +1,6 @@
+<?php
+$pageTitle = 'Gift By Type | Gift Store';
+require __DIR__ . '/includes/header.php';
+?>
+
+<?php require __DIR__ . '/includes/footer.php'; ?>

@@ -1,0 +1,23 @@
+Options -Indexes
+DirectoryIndex index.php index.html
+
+# Local XAMPP database settings. Replace these before deploying.
+<IfModule mod_env.c>
+SetEnv GIFTSTORE_DB_HOST localhost
+SetEnv GIFTSTORE_DB_NAME giftstore
+SetEnv GIFTSTORE_DB_USER root
+</IfModule>
+
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+<FilesMatch "^(config|functions|database\.local|push\.local)\.php$">
+Require all denied
+</FilesMatch>
+
+<FilesMatch "(^\.env|\.sql$)">
+Require all denied
+</FilesMatch>
